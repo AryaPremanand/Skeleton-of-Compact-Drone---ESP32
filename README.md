@@ -1,7 +1,7 @@
 # Skeleton-of-Compact-Drone---ESP32
 
 A quadcopter frame that I designed in Fusion360, with a central battery bay under where the ESP32/PCB is meant to be zip-tied, along with a motor mount at the end of each arm.
-
+![Full drone frame](dronefullmain.png)
 ## Features
 - X-shaped frame with cutouts and ribs to balance strength and weight
 - Central battery bay with strap slots
